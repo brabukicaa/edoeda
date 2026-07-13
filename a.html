@@ -1,0 +1,939 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Edo</title>
+
+<link rel="icon" type="image/jpeg" href="Logo.jpg">
+
+<link rel="stylesheet" href="a.css">
+
+</head>
+
+<body>
+
+<div id="home">
+
+<header>
+
+<div class="logo">
+<img src="Logo.jpg" alt="Edo Moler logo" class="logo-img">
+<div class="logo-text">EDO</div>
+</div>
+
+<nav>
+
+<a href="#pocetna"
+data-sr="Početna"
+data-en="Home"
+data-de="Startseite">
+Početna
+</a>
+
+<a href="#onama"
+data-sr="O nama"
+data-en="About Us"
+data-de="Über Uns">
+O nama
+</a>
+
+<a href="#tehnike"
+data-sr="Tehnike"
+data-en="Techniques"
+data-de="Techniken">
+Tehnike
+</a>
+
+<a href="#kontakt"
+data-sr="Kontakt"
+data-en="Contact"
+data-de="Kontakt">
+Kontakt
+</a>
+
+</nav>
+
+<div class="jezici">
+
+<button onclick="setLanguage('sr')">
+SRP
+</button>
+
+<button onclick="setLanguage('en')">
+ENG
+</button>
+
+<button onclick="setLanguage('de')">
+DE
+</button>
+
+</div>
+
+</header>
+
+<section id="pocetna" class="hero">
+
+<h1
+data-sr="Katalog usluga i dekorativnih tehnika"
+data-en="Catalog of services and decorative techniques"
+data-de="Katalog der Dienstleistungen und Dekortechniken">
+
+Katalog usluga i dekorativnih tehnika
+
+</h1>
+
+<p
+data-sr="Krečenje, dekorativne tehnike, rigips i adaptacije prostora."
+data-en="Painting, decorative techniques, drywall and renovations."
+data-de="Malerarbeiten, Dekortechniken, Rigips und Renovierungen.">
+
+Krečenje, dekorativne tehnike, rigips i adaptacije prostora.
+
+</p>
+
+<a href="tel:062316600" class="pozovi">
+
+Pozovi odmah
+
+</a>
+
+</section>
+
+<section id="onama">
+
+<h2
+data-sr="O nama"
+data-en="About Us"
+data-de="Über Uns">
+
+O nama
+
+</h2>
+
+<p
+data-sr="Edo pruža profesionalne molerske usluge, dekorativne tehnike i adaptacije prostora."
+data-en="Edo provides professional painting services, decorative techniques and renovations."
+data-de="Edo bietet professionelle Malerarbeiten, Dekortechniken und Renovierungen an.">
+
+Edo pruža profesionalne molerske usluge, dekorativne tehnike i adaptacije prostora.
+
+</p>
+
+</section>
+
+<section id="tehnike">
+
+<h2
+data-sr="Tehnike rada"
+data-en="Work Techniques"
+data-de="Arbeitstechniken">
+
+Tehnike rada
+
+</h2>
+
+<div class="cards">
+
+<div class="card adaptacija-card">
+
+<h3>Adaptacija potkrovlja</h3>
+
+<p>11 slika</p>
+
+<button onclick="showPage('adaptacijaPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card beton-card">
+
+<h3>Beton tehnika</h3>
+
+<p>5 slika</p>
+
+<button onclick="showPage('betonPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card dekorativni-card">
+
+<h3>Dekorativni premazi</h3>
+
+<p>8 slika</p>
+
+<button onclick="showPage('dekorativniPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card glamur-card">
+
+<h3>Glamur</h3>
+
+<p>3 slike</p>
+
+<button onclick="showPage('glamurPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card kamin-card">
+
+<h3>Kamin dekoracija</h3>
+
+<p>8 slika</p>
+
+<button onclick="showPage('kaminPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card marmorino-card">
+
+<h3>Marmorino</h3>
+
+<p>4 slike</p>
+
+<button onclick="showPage('marmorinoPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card rigips-card">
+
+<h3>Rigips plafoni</h3>
+
+<p>10 slika</p>
+
+<button onclick="showPage('rigipsPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card rigips-ukrasni-card">
+
+<h3>Rigips ukrasni elementi</h3>
+
+<p>20 slika</p>
+
+<button onclick="showPage('rigipsUkrasniPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card sahara-card">
+
+<h3>Sahara</h3>
+
+<p>9 slika</p>
+
+<button onclick="showPage('saharaPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card skrivaci-card">
+
+<h3>Skrivači i linijska rasveta</h3>
+
+<p>24 slike</p>
+
+<button onclick="showPage('skrivaciPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card stencil-card">
+
+<h3>Stencil tehnika</h3>
+
+<p>21 slika</p>
+
+<button onclick="showPage('stencilPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card tapete-card">
+
+<h3>Tapete</h3>
+
+<p>6 slika</p>
+
+<button onclick="showPage('tapetePage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card traventino-card">
+
+<h3>Travertino</h3>
+
+<p>40 slika</p>
+
+<button onclick="showPage('traventinoPage')">
+Detaljnije
+</button>
+
+</div>
+
+<div class="card lajsne-card">
+
+<h3>Ukrasne lajsne</h3>
+
+<p>16 slika</p>
+
+<button onclick="showPage('lajsnePage')">
+Detaljnije
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="kontakt">
+
+<h2
+data-sr="Kontakt"
+data-en="Contact"
+data-de="Kontakt">
+
+Kontakt
+
+</h2>
+
+<p>
+Telefon:
+<a href="tel:062316600">
+062 316 600
+</a>
+</p>
+
+</section>
+
+</div>
+
+<!-- ADAPTACIJA -->
+
+<div id="adaptacijaPage" class="hidden page">
+
+<h1>Adaptacija prostora</h1>
+
+<p>Ovde ide opis adaptacije prostora.</p>
+
+<div class="slike-grid">
+
+<img src="Adaptacijapotkrovlja1.jpg" alt="">
+<img src="Adaptacijapotkrovlja2.jpg" alt="">
+<img src="Adaptacijapotkrovlja3.jpg" alt="">
+<img src="Adaptacijapotkrovlja4.jpg" alt="">
+<img src="Adaptacijapotkrovlja5.jpg" alt="">
+<img src="Adaptacijapotkrovlja6.jpg" alt="">
+<img src="Adaptacijapotkrovlja7.jpg" alt="">
+<img src="Adaptacijapotkrovlja8.jpg" alt="">
+<img src="Adaptacijapotkrovlja9.jpg" alt="">
+<img src="Adaptacijapotkrovlja10.jpg" alt="">
+<img src="Adaptacijapotkrovlja11.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- BETON -->
+
+<div id="betonPage" class="hidden page">
+
+<h1>Beton tehnika</h1>
+
+<p>Ovde ide opis beton tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Betontehnika1.jpg" alt="">
+<img src="Betontehnika2.jpg" alt="">
+<img src="Betontehnika3.jpg" alt="">
+<img src="Betontehnika4.jpg" alt="">
+<img src="Betontehnika5.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- DEKORATIVNI -->
+
+<div id="dekorativniPage" class="hidden page">
+
+<h1>Dekorativni premazi</h1>
+
+<p>Ovde ide opis dekorativnih premaza.</p>
+
+<div class="slike-grid">
+
+<img src="Dekorativnipaneli1.jpg" alt="">
+<img src="Dekorativnipaneli2.jpg" alt="">
+<img src="Dekorativnipaneli3.jpg" alt="">
+<img src="Dekorativnipaneli4.jpg" alt="">
+<img src="Dekorativnipaneli5.jpg" alt="">
+<img src="Dekorativnipaneli6.jpg" alt="">
+<img src="Dekorativnipaneli7.jpg" alt="">
+<img src="Dekorativnipaneli8.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- GLAMUR -->
+
+<div id="glamurPage" class="hidden page">
+
+<h1>Glamur</h1>
+
+<p>Ovde ide opis glamur tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Glamur1.jpg" alt="">
+<img src="Glamur2.jpg" alt="">
+<img src="Glamur3.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- KAMIN -->
+
+<div id="kaminPage" class="hidden page">
+
+<h1>Kamin dekoracija</h1>
+
+<p>Ovde ide opis kamin dekoracije.</p>
+
+<div class="slike-grid">
+
+<img src="Kamindekoracija1.jpg" alt="">
+<img src="Kamindekoracija2.jpg" alt="">
+<img src="Kamindekoracija3.jpg" alt="">
+<img src="Kamindekoracija4.jpg" alt="">
+<img src="Kamindekoracija5.jpg" alt="">
+<img src="Kamindekoracija6.jpg" alt="">
+<img src="Kamindekoracija7.jpg" alt="">
+<img src="Kamindekoracija8.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- MARMORINO -->
+
+<div id="marmorinoPage" class="hidden page">
+
+<h1>Marmorino</h1>
+
+<p>Ovde ide opis marmorino tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Marmorino1.jpg" alt="">
+<img src="Marmorino2.jpg" alt="">
+<img src="Marmorino3.jpg" alt="">
+<img src="Marmorino4.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- RIGIPS -->
+
+<div id="rigipsPage" class="hidden page">
+
+<h1>Rigips plafoni</h1>
+
+<p>Ovde ide opis rigips plafona.</p>
+
+<div class="slike-grid">
+
+<img src="Rigips1.jpg" alt="">
+<img src="Rigips2.jpg" alt="">
+<img src="Rigips3.jpg" alt="">
+<img src="Rigips4.jpg" alt="">
+<img src="Rigips5.jpg" alt="">
+<img src="Rigips6.jpg" alt="">
+<img src="Rigips7.jpg" alt="">
+<img src="Rigips8.jpg" alt="">
+<img src="Rigips9.jpg" alt="">
+<img src="Rigips10.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- RIGIPS UKRASNI -->
+
+<div id="rigipsUkrasniPage" class="hidden page">
+
+<h1>Rigips ukrasni elementi</h1>
+
+<p>Ovde ide opis ukrasnih elemenata.</p>
+
+<div class="slike-grid">
+
+<img src="Rigipsuk1.jpg" alt="">
+<img src="Rigipsuk2.jpg" alt="">
+<img src="Rigipsuk3.jpg" alt="">
+<img src="Rigipsuk4.jpg" alt="">
+<img src="Rigipsuk5.jpg" alt="">
+<img src="Rigipsuk6.jpg" alt="">
+<img src="Rigipsuk7.jpg" alt="">
+<img src="Rigipsuk8.jpg" alt="">
+<img src="Rigipsuk9.jpg" alt="">
+<img src="Rigipsuk10.jpg" alt="">
+<img src="Rigipsuk11.jpg" alt="">
+<img src="Rigipsuk12.jpg" alt="">
+<img src="Rigipsuk13.jpg" alt="">
+<img src="Rigipsuk14.jpg" alt="">
+<img src="Rigipsuk15.jpg" alt="">
+<img src="Rigipsuk16.jpg" alt="">
+<img src="Rigipsuk17.jpg" alt="">
+<img src="Rigipsuk18.jpg" alt="">
+<img src="Rigipsuk19.jpg" alt="">
+<img src="Rigipsuk20.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- SAHARA -->
+
+<div id="saharaPage" class="hidden page">
+
+<h1>Sahara</h1>
+
+<p>Ovde ide opis sahara tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Sahara1.jpg" alt="">
+<img src="Sahara2.jpg" alt="">
+<img src="Sahara3.jpg" alt="">
+<img src="Sahara4.jpg" alt="">
+<img src="Sahara5.jpg" alt="">
+<img src="Sahara6.jpg" alt="">
+<img src="Sahara7.jpg" alt="">
+<img src="Sahara8.jpg" alt="">
+<img src="Sahara9.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- SKRIVACI -->
+
+<div id="skrivaciPage" class="hidden page">
+
+<h1>Skrivači i linijska rasveta</h1>
+
+<p>Ovde ide opis skrivača i rasvete.</p>
+
+<div class="slike-grid">
+
+<img src="Skrivaci1.jpg" alt="">
+<img src="Skrivaci2.jpg" alt="">
+<img src="Skrivaci3.jpg" alt="">
+<img src="Skrivaci4.jpg" alt="">
+<img src="Skrivaci5.jpg" alt="">
+<img src="Skrivaci6.jpg" alt="">
+<img src="Skrivaci7.jpg" alt="">
+<img src="Skrivaci8.jpg" alt="">
+<img src="Skrivaci9.jpg" alt="">
+<img src="Skrivaci10.jpg" alt="">
+<img src="Skrivaci11.jpg" alt="">
+<img src="Skrivaci12.jpg" alt="">
+<img src="Skrivaci13.jpg" alt="">
+<img src="Skrivaci14.jpg" alt="">
+<img src="Skrivaci15.jpg" alt="">
+<img src="Skrivaci16.jpg" alt="">
+<img src="Skrivaci17.jpg" alt="">
+<img src="Skrivaci18.jpg" alt="">
+<img src="Skrivaci19.jpg" alt="">
+<img src="Skrivaci20.jpg" alt="">
+<img src="Skrivaci21.jpg" alt="">
+<img src="Skrivaci22.jpg" alt="">
+<img src="Skrivaci23.jpg" alt="">
+<img src="Skrivaci24.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- STENCIL -->
+
+<div id="stencilPage" class="hidden page">
+
+<h1>Stencil tehnika</h1>
+
+<p>Ovde ide opis stencil tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Stencil1.jpg" alt="">
+<img src="Stencil2.jpg" alt="">
+<img src="Stencil3.jpg" alt="">
+<img src="Stencil4.jpg" alt="">
+<img src="Stencil5.jpg" alt="">
+<img src="Stencil6.jpg" alt="">
+<img src="Stencil7.jpg" alt="">
+<img src="Stencil8.jpg" alt="">
+<img src="Stencil9.jpg" alt="">
+<img src="Stencil10.jpg" alt="">
+<img src="Stencil11.jpg" alt="">
+<img src="Stencil12.jpg" alt="">
+<img src="Stencil13.jpg" alt="">
+<img src="Stencil14.jpg" alt="">
+<img src="Stencil15.jpg" alt="">
+<img src="Stencil16.jpg" alt="">
+<img src="Stencil7.jpg" alt="">
+<img src="Stencil18.jpg" alt="">
+<img src="Stencil19.jpg" alt="">
+<img src="Stencil20.jpg" alt="">
+<img src="Stencil21.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- TAPETE -->
+
+<div id="tapetePage" class="hidden page">
+
+<h1>Tapete</h1>
+
+<p>Ovde ide opis tapeta.</p>
+
+<div class="slike-grid">
+
+<img src="Tapete1.jpg" alt="">
+<img src="Tapete2.jpg" alt="">
+<img src="Tapete3.jpg" alt="">
+<img src="Tapete4.jpg" alt="">
+<img src="Tapete5.jpg" alt="">
+<img src="Tapete6.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- TRAVENTINO -->
+
+<div id="traventinoPage" class="hidden page">
+
+<h1>Traventino</h1>
+
+<p>Ovde ide opis traventino tehnike.</p>
+
+<div class="slike-grid">
+
+<img src="Traventino1.jpg" alt="">
+<img src="Traventino2.jpg" alt="">
+<img src="Traventino3.jpg" alt="">
+<img src="Traventino4.jpg" alt="">
+<img src="Traventino5.jpg" alt="">
+<img src="Traventino6.jpg" alt="">
+<img src="Traventino7.jpg" alt="">
+<img src="Traventino8.jpg" alt="">
+<img src="Traventino9.jpg" alt="">
+<img src="Traventino10.jpg" alt="">
+<img src="Traventino11.jpg" alt="">
+<img src="Traventino12.jpg" alt="">
+<img src="Traventino13.jpg" alt="">
+<img src="Traventino14.jpg" alt="">
+<img src="Traventino15.jpg" alt="">
+<img src="Traventino16.jpg" alt="">
+<img src="Traventino17.jpg" alt="">
+<img src="Traventino18.jpg" alt="">
+<img src="Traventino19.jpg" alt="">
+<img src="Traventino20.jpg" alt="">
+<img src="Traventino21.jpg" alt="">
+<img src="Traventino22.jpg" alt="">
+<img src="Traventino23.jpg" alt="">
+<img src="Traventino24.jpg" alt="">
+<img src="Traventino25.jpg" alt="">
+<img src="Traventino26.jpg" alt="">
+<img src="Traventino27.jpg" alt="">
+<img src="Traventino28.jpg" alt="">
+<img src="Traventino29.jpg" alt="">
+<img src="Traventino30.jpg" alt="">
+<img src="Traventino31.jpg" alt="">
+<img src="Traventino32.jpg" alt="">
+<img src="Traventino33.jpg" alt="">
+<img src="Traventino34.jpg" alt="">
+<img src="Traventino35.jpg" alt="">
+<img src="Traventino36.jpg" alt="">
+<img src="Traventino37.jpg" alt="">
+<img src="Traventino38.jpg" alt="">
+<img src="Traventino39.jpg" alt="">
+<img src="Traventino40.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<!-- LAJSNE -->
+
+<div id="lajsnePage" class="hidden page">
+
+<h1>Ukrasne lajsne</h1>
+
+<p>Ovde ide opis ukrasnih lajsni.</p>
+
+<div class="slike-grid">
+
+<img src="Ukrasnelajsne1.jpg" alt="">
+<img src="Ukrasnelajsne2.jpg" alt="">
+<img src="Ukrasnelajsne3.jpg" alt="">
+<img src="Ukrasnelajsne4.jpg" alt="">
+<img src="Ukrasnelajsne5.jpg" alt="">
+<img src="Ukrasnelajsne6.jpg" alt="">
+<img src="Ukrasnelajsne7.jpg" alt="">
+<img src="Ukrasnelajsne8.jpg" alt="">
+<img src="Ukrasnelajsne9.jpg" alt="">
+<img src="Ukrasnelajsne10.jpg" alt="">
+<img src="Ukrasnelajsne11.jpg" alt="">
+<img src="Ukrasnelajsne12.jpg" alt="">
+<img src="Ukrasnelajsne13.jpg" alt="">
+<img src="Ukrasnelajsne14.jpg" alt="">
+<img src="Ukrasnelajsne15.jpg" alt="">
+<img src="Ukrasnelajsne16.jpg" alt="">
+
+</div>
+
+<button onclick="goHome()">← Nazad</button>
+
+</div>
+
+<script>
+
+function showPage(pageId){
+
+document.getElementById("home").style.display="none";
+
+document.querySelectorAll(".page").forEach(function(page){
+
+page.style.display="none";
+
+});
+
+document.getElementById(pageId).style.display="block";
+
+window.scrollTo(0,0);
+
+}
+
+function goHome(){
+
+document.getElementById("home").style.display="block";
+
+document.querySelectorAll(".page").forEach(function(page){
+
+page.style.display="none";
+
+});
+
+window.scrollTo(0,0);
+
+}
+
+function setLanguage(lang){
+
+const elements=document.querySelectorAll("[data-sr]");
+
+elements.forEach(function(el){
+
+el.textContent=el.getAttribute("data-"+lang);
+
+});
+
+}
+
+window.onload = function(){
+
+const lightbox = document.getElementById("lightbox");
+const lightboxImg = document.getElementById("lightbox-img");
+
+let trenutna = 0;
+
+function getCurrentGalleryImages(){
+
+const activePage = document.querySelector(".page[style*='display: block']");
+
+return activePage ? activePage.querySelectorAll(".slike-grid img") : [];
+
+}
+
+function otvori(){
+
+const currentLightbox = document.getElementById("lightbox");
+const currentLightboxImg = document.getElementById("lightbox-img");
+const slike = getCurrentGalleryImages();
+
+if(currentLightbox && currentLightboxImg && slike.length>0){
+
+currentLightbox.style.display="flex";
+currentLightboxImg.src=slike[trenutna].src;
+
+}
+
+}
+
+document.querySelectorAll(".slike-grid img").forEach(function(img){
+
+img.onclick=function(){
+
+const slike = getCurrentGalleryImages();
+trenutna = Array.from(slike).indexOf(img);
+
+otvori();
+
+}
+
+});
+
+document.getElementById("close").onclick=function(){
+
+lightbox.style.display="none";
+
+}
+
+lightbox.onclick=function(e){
+
+if(e.target===lightbox){
+
+lightbox.style.display="none";
+
+}
+
+}
+
+document.getElementById("next").onclick=function(){
+
+const slike = getCurrentGalleryImages();
+
+if(!slike.length) return;
+
+trenutna++;
+
+if(trenutna>=slike.length){
+
+trenutna=0;
+
+}
+
+otvori();
+
+}
+
+document.getElementById("prev").onclick=function(){
+
+const slike = getCurrentGalleryImages();
+
+if(!slike.length) return;
+
+trenutna--;
+
+if(trenutna<0){
+
+trenutna=slike.length-1;
+
+}
+
+otvori();
+
+}
+
+document.addEventListener("keydown",function(e){
+
+if(lightbox.style.display!="flex") return;
+
+if(e.key=="ArrowRight"){
+
+document.getElementById("next").click();
+
+}
+
+if(e.key=="ArrowLeft"){
+
+document.getElementById("prev").click();
+
+}
+
+if(e.key=="Escape"){
+
+lightbox.style.display="none";
+
+}
+
+});
+
+};
+
+</script>
+
+<div id="lightbox">
+
+<span id="close">&times;</span>
+
+<span id="prev">&#10094;</span>
+
+<img id="lightbox-img">
+
+<span id="next">&#10095;</span>
+
+</div>
+
+</body>
+</html>

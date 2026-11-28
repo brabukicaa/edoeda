@@ -11,7 +11,7 @@
 
 <link rel="icon" type="image/jpeg" href="Logo.jpg">
 
-<link rel="stylesheet" href="a.css?v=20261128d">
+<link rel="stylesheet" href="a.css?v=20261128e">
 
 </head>
 
@@ -716,7 +716,7 @@ Detaljnije
 
 <!-- POZIVNA STRANA -->
 
-<div id="callPage" class="hidden page call-page" style="background:linear-gradient(135deg,#d9d2c7 0%,#f5f1e9 46%,#cec4b4 100%) !important;background-image:linear-gradient(135deg,#d9d2c7 0%,#f5f1e9 46%,#cec4b4 100%) !important;color:#2d261f !important;">
+<div id="callPage" class="hidden page call-page">
 
 <button type="button" class="back-button" onclick="goHome()">← Nazad na početnu</button>
 
@@ -726,9 +726,9 @@ Detaljnije
 <p>Imate pitanje ili planirate adaptaciju prostora? Javite nam se — odgovorićemo vam u najkraćem roku.</p>
 </div>
 
-<div class="contact-layout" style="display:grid;grid-template-columns:minmax(280px,.85fr) minmax(380px,1.15fr);gap:55px;width:min(1180px,100%);margin:0 auto;align-items:center;">
+<div class="contact-layout">
 
-<div class="contact-details" style="display:flex;flex-direction:column;gap:14px;">
+<div class="contact-details">
 
 <div class="contact-detail">
 <span class="contact-icon">☎</span>
@@ -745,26 +745,32 @@ Detaljnije
 <div><small>ADRESA</small><strong>Osmi mart, Novi Pazar</strong><span>Srbija</span></div>
 </div>
 
+<div class="working-hours">
+<small>RADNO VRIJEME</small>
+<div><span>Ponedjeljak – Subota</span><strong>08:00 – 19:00</strong></div>
+<div><span>Nedjelja</span><strong>Zatvoreno</strong></div>
 </div>
 
-<form class="contact-form" style="display:block;width:100%;box-sizing:border-box;background:rgba(48,19,7,.96);border:1px solid rgba(255,255,255,.05);border-radius:18px;padding:34px 38px;box-shadow:0 25px 50px rgba(0,0,0,.25);text-align:left;color:white;" action="https://formsubmit.co/elvedinbihorac80@gmail.com" method="POST">
+</div>
+
+<form class="contact-form" action="https://formsubmit.co/elvedinbihorac80@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="Novi upit sa Edo sajta">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
 
-<h2 style="text-align:left;font-family:Georgia,serif;font-size:34px;margin:0 0 6px;color:white;">Pošaljite upit</h2>
-<p style="text-align:left;text-indent:0;margin:0 0 24px;color:#bda99b;font-size:14px;">Popunite polja i javite nam se direktno putem e-maila.</p>
+<h2>Pošaljite upit</h2>
+<p>Popunite polja i otvoriće se vaše slanje poruke na e-mail.</p>
 
-<label for="name" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">IME I PREZIME</label>
-<input id="name" style="width:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" type="text" name="Ime i prezime" placeholder="Vaše ime" required>
+<label for="name">IME I PREZIME</label>
+<input id="name" type="text" name="Ime i prezime" placeholder="Vaše ime" required>
 
-<label for="phone" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">TELEFON</label>
-<input id="phone" style="width:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" type="tel" name="Telefon" placeholder="06x xxx xxx" required>
+<label for="phone">TELEFON</label>
+<input id="phone" type="tel" name="Telefon" placeholder="06x xxx xxx" required>
 
-<label for="message" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">PORUKA</label>
-<textarea id="message" style="width:100%;box-sizing:border-box;min-height:100px;resize:vertical;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" name="Poruka" placeholder="Šta vam treba, dimenzije prostora, željeni stil i boja..." required></textarea>
+<label for="message">PORUKA</label>
+<textarea id="message" name="Poruka" placeholder="Šta vam treba, dimenzije prostora, željeni stil i boja..." required></textarea>
 
-<button type="submit" style="width:100%;margin:22px 0 0;padding:16px;border:none;border-radius:40px;background:#d99436;color:#241006;font-weight:bold;letter-spacing:2px;font-size:13px;">POŠALJI UPIT <span>➜</span></button>
+<button type="submit">POŠALJI UPIT <span>➜</span></button>
 </form>
 
 </div>

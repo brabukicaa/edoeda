@@ -11,7 +11,7 @@
 
 <link rel="icon" type="image/jpeg" href="Logo.jpg">
 
-<link rel="stylesheet" href="a.css">
+<link rel="stylesheet" href="a.css?v=20261128d">
 
 </head>
 
@@ -25,38 +25,6 @@
 <img src="Logo.jpg" alt="Edo Moler logo" class="logo-img">
 <div class="logo-text">EDO</div>
 </div>
-
-<nav>
-
-<a href="#pocetna"
-data-sr="Početna"
-data-en="Home"
-data-de="Startseite">
-Početna
-</a>
-
-<a href="#onama"
-data-sr="O nama"
-data-en="About Us"
-data-de="Über Uns">
-O nama
-</a>
-
-<a href="#tehnike"
-data-sr="Tehnike"
-data-en="Techniques"
-data-de="Techniken">
-Tehnike
-</a>
-
-<a href="#kontakt"
-data-sr="Kontakt"
-data-en="Contact"
-data-de="Kontakt">
-Kontakt
-</a>
-
-</nav>
 
 <div class="jezici">
 
@@ -78,51 +46,61 @@ DE
 
 <section id="pocetna" class="hero">
 
+<div class="hero-content">
+<span class="hero-eyebrow">PREMIUM MOLERSKI RADOVI • NOVI PAZAR</span>
+
 <h1
-data-sr="Katalog usluga i dekorativnih tehnika"
-data-en="Catalog of services and decorative techniques"
-data-de="Katalog der Dienstleistungen und Dekortechniken">
-
-Katalog usluga i dekorativnih tehnika
-
+data-sr="Vaš prostor zaslužuje savršen završni detalj"
+data-en="Your space deserves a perfect finishing touch"
+data-de="Ihr Raum verdient eine perfekte letzte Note">
+Vaš prostor zaslužuje savršen završni detalj
 </h1>
 
 <p
-data-sr="Krečenje, dekorativne tehnike, rigips i adaptacije prostora."
-data-en="Painting, decorative techniques, drywall and renovations."
-data-de="Malerarbeiten, Dekortechniken, Rigips und Renovierungen.">
-
-Krečenje, dekorativne tehnike, rigips i adaptacije prostora.
-
+data-sr="Od prvog poteza do posljednjeg detalja — krečenje, rigips, dekorativne tehnike i kompletne adaptacije prostora."
+data-en="From the first stroke to the final detail — painting, drywall, decorative techniques and complete renovations."
+data-de="Vom ersten Pinselstrich bis zum letzten Detail — Malerarbeiten, Rigips, Dekortechniken und komplette Renovierungen.">
+Od prvog poteza do posljednjeg detalja — krečenje, rigips, dekorativne tehnike i kompletne adaptacije prostora.
 </p>
 
-<a href="tel:062316600" class="pozovi">
+<div class="hero-actions">
+<button type="button" onclick="showPage('callPage')" class="pozovi">Zatraži ponudu <span>➜</span></button>
+<a href="#tehnike" class="hero-gallery">Pogledaj radove</a>
+</div>
 
-Pozovi odmah
-
-</a>
+<div class="hero-features">
+<div><strong>10+</strong><span>godina iskustva</span></div>
+<div><strong>100%</strong><span>posvećenost radu</span></div>
+<div><strong>EDO</strong><span>pouzdan kvalitet</span></div>
+</div>
+</div>
 
 </section>
 
 <section id="onama">
 
+<div class="about-card">
+<span class="eyebrow-dark">NAŠA PRIČA</span>
 <h2
-data-sr="O nama"
-data-en="About Us"
-data-de="Über Uns">
-
-O nama
-
+data-sr="Preciznost koja ostaje vidljiva"
+data-en="Precision that stays visible"
+data-de="Präzision, die sichtbar bleibt">
+Preciznost koja ostaje vidljiva
 </h2>
 
 <p
-data-sr="Edo pruža profesionalne molerske usluge, dekorativne tehnike i adaptacije prostora."
-data-en="Edo provides professional painting services, decorative techniques and renovations."
-data-de="Edo bietet professionelle Malerarbeiten, Dekortechniken und Renovierungen an.">
-
-Edo pruža profesionalne molerske usluge, dekorativne tehnike i adaptacije prostora.
-
+data-sr="EDO je specijalizovan tim za molerske, dekorativne i adaptacijske radove. Svaki projekat tretiramo kao jedinstven — od detaljne pripreme površina, preko pažljivo odabranih materijala, do besprekornih završnih detalja."
+data-en="EDO specializes in painting, decorative and renovation work. We treat every project as unique — from careful surface preparation to selected materials and flawless finishing details."
+data-de="EDO ist auf Maler-, Dekorations- und Renovierungsarbeiten spezialisiert. Jedes Projekt behandeln wir individuell — von der Vorbereitung bis zu ausgewählten Materialien und makellosen Details.">
+EDO je specijalizovan tim za molerske, dekorativne i adaptacijske radove. Svaki projekat tretiramo kao jedinstven — od detaljne pripreme površina, preko pažljivo odabranih materijala, do besprekornih završnih detalja.
 </p>
+
+<div class="about-values">
+<div><span>01</span><strong>Čista i uredna izvedba</strong></div>
+<div><span>02</span><strong>Moderni dekorativni efekti</strong></div>
+<div><span>03</span><strong>Kvalitet koji traje</strong></div>
+</div>
+</div>
 
 </section>
 
@@ -308,26 +286,6 @@ Detaljnije
 </div>
 
 </div>
-
-</section>
-
-<section id="kontakt">
-
-<h2
-data-sr="Kontakt"
-data-en="Contact"
-data-de="Kontakt">
-
-Kontakt
-
-</h2>
-
-<p>
-Telefon:
-<a href="tel:062316600">
-062 316 600
-</a>
-</p>
 
 </section>
 
@@ -756,184 +714,125 @@ Telefon:
 
 </div>
 
+<!-- POZIVNA STRANA -->
+
+<div id="callPage" class="hidden page call-page" style="background:linear-gradient(135deg,#d9d2c7 0%,#f5f1e9 46%,#cec4b4 100%) !important;background-image:linear-gradient(135deg,#d9d2c7 0%,#f5f1e9 46%,#cec4b4 100%) !important;color:#2d261f !important;">
+
+<button type="button" class="back-button" onclick="goHome()">← Nazad na početnu</button>
+
+<div class="call-intro">
+<span class="eyebrow">KONTAKTIRAJTE NAS</span>
+<h1>Pošaljite upit</h1>
+<p>Imate pitanje ili planirate adaptaciju prostora? Javite nam se — odgovorićemo vam u najkraćem roku.</p>
+</div>
+
+<div class="contact-layout" style="display:grid;grid-template-columns:minmax(280px,.85fr) minmax(380px,1.15fr);gap:55px;width:min(1180px,100%);margin:0 auto;align-items:center;">
+
+<div class="contact-details" style="display:flex;flex-direction:column;gap:14px;">
+
+<div class="contact-detail">
+<span class="contact-icon">☎</span>
+<div><small>TELEFON</small><a href="tel:062316600">062 316 600</a></div>
+</div>
+
+<div class="contact-detail">
+<span class="contact-icon">✉</span>
+<div><small>E-MAIL</small><a href="mailto:elvedinbihorac80@gmail.com">elvedinbihorac80@gmail.com</a></div>
+</div>
+
+<div class="contact-detail">
+<span class="contact-icon">⌖</span>
+<div><small>ADRESA</small><strong>Osmi mart, Novi Pazar</strong><span>Srbija</span></div>
+</div>
+
+</div>
+
+<form class="contact-form" style="display:block;width:100%;box-sizing:border-box;background:rgba(48,19,7,.96);border:1px solid rgba(255,255,255,.05);border-radius:18px;padding:34px 38px;box-shadow:0 25px 50px rgba(0,0,0,.25);text-align:left;color:white;" action="https://formsubmit.co/elvedinbihorac80@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Novi upit sa Edo sajta">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_template" value="table">
+
+<h2 style="text-align:left;font-family:Georgia,serif;font-size:34px;margin:0 0 6px;color:white;">Pošaljite upit</h2>
+<p style="text-align:left;text-indent:0;margin:0 0 24px;color:#bda99b;font-size:14px;">Popunite polja i javite nam se direktno putem e-maila.</p>
+
+<label for="name" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">IME I PREZIME</label>
+<input id="name" style="width:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" type="text" name="Ime i prezime" placeholder="Vaše ime" required>
+
+<label for="phone" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">TELEFON</label>
+<input id="phone" style="width:100%;box-sizing:border-box;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" type="tel" name="Telefon" placeholder="06x xxx xxx" required>
+
+<label for="message" style="display:block;color:#c98b3d;letter-spacing:2px;font-size:10px;margin:14px 0 7px;">PORUKA</label>
+<textarea id="message" style="width:100%;box-sizing:border-box;min-height:100px;resize:vertical;border:1px solid rgba(255,255,255,.13);background:rgba(255,255,255,.06);color:white;border-radius:10px;padding:15px;font-size:15px;outline:none;" name="Poruka" placeholder="Šta vam treba, dimenzije prostora, željeni stil i boja..." required></textarea>
+
+<button type="submit" style="width:100%;margin:22px 0 0;padding:16px;border:none;border-radius:40px;background:#d99436;color:#241006;font-weight:bold;letter-spacing:2px;font-size:13px;">POŠALJI UPIT <span>➜</span></button>
+</form>
+
+</div>
+
+</div>
+
 <script>
 
 function showPage(pageId){
-
 document.getElementById("home").style.display="none";
-
-document.querySelectorAll(".page").forEach(function(page){
-
-page.style.display="none";
-
-});
-
+document.querySelectorAll(".page").forEach(function(page){page.style.display="none";});
 document.getElementById(pageId).style.display="block";
-
 window.scrollTo(0,0);
-
 }
 
 function goHome(){
-
 document.getElementById("home").style.display="block";
-
-document.querySelectorAll(".page").forEach(function(page){
-
-page.style.display="none";
-
-});
-
+document.querySelectorAll(".page").forEach(function(page){page.style.display="none";});
 window.scrollTo(0,0);
-
 }
 
 function setLanguage(lang){
-
 const elements=document.querySelectorAll("[data-sr]");
-
-elements.forEach(function(el){
-
-el.textContent=el.getAttribute("data-"+lang);
-
-});
-
+elements.forEach(function(el){el.textContent=el.getAttribute("data-"+lang);});
 }
 
-window.onload = function(){
-
-const lightbox = document.getElementById("lightbox");
-const lightboxImg = document.getElementById("lightbox-img");
-
-let trenutna = 0;
+window.onload=function(){
+const lightbox=document.getElementById("lightbox");
+const lightboxImg=document.getElementById("lightbox-img");
+let trenutna=0;
 
 function getCurrentGalleryImages(){
-
-const activePage = document.querySelector(".page[style*='display: block']");
-
-return activePage ? activePage.querySelectorAll(".slike-grid img") : [];
-
+const activePage=document.querySelector(".page[style*='display: block']");
+return activePage?activePage.querySelectorAll(".slike-grid img"):[];
 }
 
 function otvori(){
-
-const currentLightbox = document.getElementById("lightbox");
-const currentLightboxImg = document.getElementById("lightbox-img");
-const slike = getCurrentGalleryImages();
-
-if(currentLightbox && currentLightboxImg && slike.length>0){
-
-currentLightbox.style.display="flex";
-currentLightboxImg.src=slike[trenutna].src;
-
-}
-
+const slike=getCurrentGalleryImages();
+if(lightbox&&lightboxImg&&slike.length>0){lightbox.style.display="flex";lightboxImg.src=slike[trenutna].src;}
 }
 
 document.querySelectorAll(".slike-grid img").forEach(function(img){
-
-img.onclick=function(){
-
-const slike = getCurrentGalleryImages();
-trenutna = Array.from(slike).indexOf(img);
-
-otvori();
-
-}
-
+img.onclick=function(){const slike=getCurrentGalleryImages();trenutna=Array.from(slike).indexOf(img);otvori();};
 });
 
-document.getElementById("close").onclick=function(){
+document.getElementById("close").onclick=function(){lightbox.style.display="none";};
+lightbox.onclick=function(e){if(e.target===lightbox){lightbox.style.display="none";}};
 
-lightbox.style.display="none";
-
-}
-
-lightbox.onclick=function(e){
-
-if(e.target===lightbox){
-
-lightbox.style.display="none";
-
-}
-
-}
-
-document.getElementById("next").onclick=function(){
-
-const slike = getCurrentGalleryImages();
-
-if(!slike.length) return;
-
-trenutna++;
-
-if(trenutna>=slike.length){
-
-trenutna=0;
-
-}
-
-otvori();
-
-}
-
-document.getElementById("prev").onclick=function(){
-
-const slike = getCurrentGalleryImages();
-
-if(!slike.length) return;
-
-trenutna--;
-
-if(trenutna<0){
-
-trenutna=slike.length-1;
-
-}
-
-otvori();
-
-}
+document.getElementById("next").onclick=function(){const slike=getCurrentGalleryImages();if(!slike.length)return;trenutna=(trenutna+1)%slike.length;otvori();};
+document.getElementById("prev").onclick=function(){const slike=getCurrentGalleryImages();if(!slike.length)return;trenutna=(trenutna-1+slike.length)%slike.length;otvori();};
 
 document.addEventListener("keydown",function(e){
-
-if(lightbox.style.display!="flex") return;
-
-if(e.key=="ArrowRight"){
-
-document.getElementById("next").click();
-
-}
-
-if(e.key=="ArrowLeft"){
-
-document.getElementById("prev").click();
-
-}
-
-if(e.key=="Escape"){
-
-lightbox.style.display="none";
-
-}
-
+if(lightbox.style.display!=="flex")return;
+if(e.key==="ArrowRight")document.getElementById("next").click();
+if(e.key==="ArrowLeft")document.getElementById("prev").click();
+if(e.key==="Escape")lightbox.style.display="none";
 });
-
 };
 
 </script>
 
 <div id="lightbox">
-
 <span id="close">&times;</span>
-
 <span id="prev">&#10094;</span>
-
 <img id="lightbox-img">
-
 <span id="next">&#10095;</span>
-
 </div>
 
 </body>
+
 </html>

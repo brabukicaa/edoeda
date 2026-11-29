@@ -11,7 +11,7 @@
 
 <link rel="icon" type="image/jpeg" href="Logo.jpg">
 
-<link rel="stylesheet" href="a.css?v=20261129d">
+<link rel="stylesheet" href="a.css?v=20261129e">
 
 </head>
 
@@ -747,7 +747,7 @@ Detaljnije
 
 </div>
 
-<form class="contact-form" action="https://formsubmit.co/elvedinbihorac80@gmail.com" method="POST">
+<form id="contactForm" class="contact-form" action="https://formsubmit.co/elvedinbihorac80@gmail.com" method="POST">
 <input type="hidden" name="_subject" value="Novi upit sa Edo sajta">
 <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_template" value="table">
@@ -824,7 +824,21 @@ if(e.key==="ArrowRight")document.getElementById("next").click();
 if(e.key==="ArrowLeft")document.getElementById("prev").click();
 if(e.key==="Escape")lightbox.style.display="none";
 });
+
+const contactForm=document.getElementById('contactForm');
+if(contactForm){contactForm.addEventListener('submit',submitContactForm);}
 };
+
+function submitContactForm(event){
+if(window.location.protocol!=='file:') return;
+event.preventDefault();
+const name=document.getElementById('name').value.trim();
+const phone=document.getElementById('phone').value.trim();
+const message=document.getElementById('message').value.trim();
+const subject=encodeURIComponent('Novi upit sa Edo sajta');
+const body=encodeURIComponent('Ime i prezime: '+name+'\nTelefon: '+phone+'\n\nPoruka:\n'+message);
+window.location.href='mailto:elvedinbihorac80@gmail.com?subject='+subject+'&body='+body;
+}
 
 </script>
 

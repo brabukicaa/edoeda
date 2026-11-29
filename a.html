@@ -11,7 +11,7 @@
 
 <link rel="icon" type="image/jpeg" href="Logo.jpg">
 
-<link rel="stylesheet" href="a.css?v=20261129b">
+<link rel="stylesheet" href="a.css?v=20261129c">
 
 </head>
 
@@ -775,14 +775,16 @@ Detaljnije
 
 function showPage(pageId){
 document.getElementById("home").style.display="none";
-document.querySelectorAll(".page").forEach(function(page){page.style.display="none";});
-document.getElementById(pageId).style.display="block";
+document.querySelectorAll(".page").forEach(function(page){page.style.display="none"; page.classList.add("hidden");});
+const target=document.getElementById(pageId);
+target.classList.remove("hidden");
+target.style.display="block";
 window.scrollTo(0,0);
 }
 
 function goHome(){
 document.getElementById("home").style.display="block";
-document.querySelectorAll(".page").forEach(function(page){page.style.display="none";});
+document.querySelectorAll(".page").forEach(function(page){page.style.display="none"; page.classList.add("hidden");});
 window.scrollTo(0,0);
 }
 

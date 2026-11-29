@@ -1606,6 +1606,516 @@ font-weight:bold;
 
 }
 
+/* STRANICE TEHNIKA */
+
+.page{
+
+padding:80px 10%;
+
+text-align:center;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+}
+
+.page h1{
+
+font-size:50px;
+
+margin-bottom:20px;
+
+color:orange;
+
+}
+
+.page p{
+
+max-width:900px;
+
+margin:0 auto 40px auto;
+
+line-height:1.8;
+
+font-size:18px;
+
+text-align:center;
+
+}
+
+/* SLIKE */
+
+.slike-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(280px,1fr));
+
+gap:20px;
+
+margin-top:30px;
+
+justify-content:center;
+
+justify-items:center;
+
+}
+
+.slike-grid img{
+
+width:100%;
+
+max-width:100%;
+
+height:250px;
+
+object-fit:cover;
+
+border-radius:12px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+
+transition:.3s;
+
+}
+
+.slike-grid img:hover{
+
+transform:scale(1.03);
+
+}
+
+/* DUGME NAZAD */
+
+.page button{
+
+padding:15px 30px;
+
+background:orange;
+
+color:white;
+
+border:none;
+
+border-radius:10px;
+
+cursor:pointer;
+
+font-size:18px;
+
+font-weight:bold;
+
+margin-top:40px;
+
+}
+
+/* HIDDEN */
+
+.hidden{
+
+display:none;
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#1f1f1f;
+
+color:white;
+
+text-align:center;
+
+padding:25px;
+
+margin-top:50px;
+
+}
+
+/* TELEFON */
+
+@media(max-width:900px){
+
+header{
+
+flex-direction:column;
+
+gap:15px;
+
+}
+
+.hero{
+
+min-height:auto;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:85px 20px 55px;
+
+background:linear-gradient(rgba(18,10,5,.78),rgba(18,10,5,.86)),url("slike/hero.jpg") center/cover;
+
+}
+
+.hero-eyebrow{font-size:10px;letter-spacing:2px;}
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.hero p{
+
+font-size:17px;
+
+margin-left:auto;
+
+margin-right:auto;
+
+}
+
+.hero-actions{
+
+justify-content:center;
+
+flex-wrap:wrap;
+
+}
+
+.hero-features{
+
+justify-content:center;
+
+margin-top:40px;
+
+width:100%;
+
+}
+
+.hero-features div{
+
+padding:0 14px;
+
+}
+
+.hero-features strong{
+
+font-size:22px;
+
+}
+
+.about-card{
+
+padding:40px 22px;
+
+}
+
+.about-card h2{
+
+font-size:34px;
+
+}
+
+.about-values{
+
+grid-template-columns:1fr;
+
+text-align:left;
+
+}
+
+.about-values div{
+
+justify-content:flex-start;
+
+padding-left:25%;
+
+}
+}
+
+/* SEKCIJE */
+
+section{
+
+padding:90px 10%;
+
+}
+
+h2{
+
+text-align:center;
+
+font-size:42px;
+
+margin-bottom:40px;
+
+}
+
+/* O NAMA */
+
+#onama p{
+
+max-width:900px;
+
+margin:auto;
+
+text-align:center;
+
+font-size:18px;
+
+line-height:1.8;
+
+}
+
+/* KARTICE */
+
+.cards{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:25px;
+
+}
+
+.card{
+
+width:300px;
+
+min-height:220px;
+
+background:white;
+
+padding:25px;
+
+border-radius:15px;
+
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+transition:.3s;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:space-between;
+
+align-items:center;
+
+text-align:center;
+
+}
+
+.card.beton-card{
+
+background-image:
+linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)),
+url("Betontehnika1.jpg");
+
+background-size:cover;
+background-position:center;
+color:white;
+
+}
+
+.card.adaptacija-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Adaptacijapotkrovlja1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.dekorativni-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Dekorativnipaneli1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.glamur-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Glamur1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.kamin-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Kamindekoracija1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.marmorino-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Marmorino1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.rigips-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Rigips1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.rigips-ukrasni-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Rigipsuk1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.sahara-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Sahara1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.skrivaci-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Skrivaci4.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.stencil-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Stencil1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.tapete-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Traventino1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.traventino-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Traventino1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.lajsne-card{
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Ukrasnelajsne1.jpg");
+background-size:cover;
+background-position:center;
+color:white;
+}
+
+.card.beton-card h3,
+.card.beton-card p,
+.card.adaptacija-card h3,
+.card.adaptacija-card p,
+.card.dekorativni-card h3,
+.card.dekorativni-card p,
+.card.glamur-card h3,
+.card.glamur-card p,
+.card.kamin-card h3,
+.card.kamin-card p,
+.card.marmorino-card h3,
+.card.marmorino-card p,
+.card.rigips-card h3,
+.card.rigips-card p,
+.card.rigips-ukrasni-card h3,
+.card.rigips-ukrasni-card p,
+.card.sahara-card h3,
+.card.sahara-card p,
+.card.skrivaci-card h3,
+.card.skrivaci-card p,
+.card.stencil-card h3,
+.card.stencil-card p,
+.card.tapete-card h3,
+.card.tapete-card p,
+.card.traventino-card h3,
+.card.traventino-card p,
+.card.lajsne-card h3,
+.card.lajsne-card p{
+color:white;
+}
+
+.card:hover{
+
+transform:translateY(-8px);
+
+}
+
+.card h3{
+
+color:orange;
+
+margin-bottom:15px;
+
+}
+
+.card p{
+
+line-height:1.6;
+
+}
+
+.card button{
+
+margin-top:20px;
+
+padding:12px;
+
+border:none;
+
+background:orange;
+
+color:white;
+
+border-radius:8px;
+
+cursor:pointer;
+
+font-weight:bold;
+
+}
+
+/* KONTAKT */
+
+#kontakt{
+
+text-align:center;
+
+}
+
+#kontakt p{
+
+font-size:22px;
+
+}
+
+#kontakt a{
+
+color:orange;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
 /* === KONTAKT STRANICA - CILJNI IZGLED === */
 #callPage.call-page {
   display: block !important;
@@ -1927,14 +2437,21 @@ font-weight:bold;
   margin-top:12px !important;
 }
 
-@media(max-width:760px){
-  #callPage.call-page{
-    padding:78px 14px 30px !important;
-  }
-  #callPage .call-intro{
-    margin:0 auto 18px !important;
-  }
-  #callPage .call-intro h1{
-    font-size:34px !important;
-  }
+/* CallPage ostaje sakriven dok se ne otvori dugmetom */
+#callPage.hidden,
+#callPage.call-page.hidden {
+  display: none !important;
+}
+
+#callPage.call-page:not(.hidden) {
+  display: block !important;
+}
+
+/* Posebna pozadina kontakt stranice */
+#callPage.call-page {
+  background: #2b2623 !important;
+  background-image:
+    radial-gradient(circle at 82% 15%, rgba(216,154,64,.10), transparent 280px),
+    linear-gradient(135deg, #312b27 0%, #25211f 100%) !important;
+  color: #fff !important;
 }

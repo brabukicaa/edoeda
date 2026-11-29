@@ -471,7 +471,7 @@ color:white;
 }
 
 .card.tapete-card{
-background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Tapete1.jpg");
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Traventino1.jpg");
 background-size:cover;
 background-position:center;
 color:white;
@@ -981,7 +981,7 @@ color:white;
 }
 
 .card.tapete-card{
-background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Tapete1.jpg");
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Traventino1.jpg");
 background-size:cover;
 background-position:center;
 color:white;
@@ -1491,7 +1491,7 @@ color:white;
 }
 
 .card.tapete-card{
-background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Tapete1.jpg");
+background-image:linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,.45)), url("Traventino1.jpg");
 background-size:cover;
 background-position:center;
 color:white;
@@ -1854,4 +1854,87 @@ font-weight:bold;
   #callPage .contact-layout { grid-template-columns: 1fr !important; gap: 18px !important; }
   #callPage .contact-form { order: 1 !important; min-height: auto !important; padding: 28px 20px !important; }
   #callPage .contact-details { order: 2 !important; }
+}
+
+/* UJEDNAČENA MAT POZADINA */
+#tehnike{
+  background:#f4f0ea !important;
+}
+
+.page:not(.call-page){
+  background:#f4f0ea !important;
+}
+
+/* KONTAKT BEZ SKROLOVANJA */
+#callPage.call-page{
+  min-height:100vh !important;
+  height:auto !important;
+  max-height:none !important;
+  overflow:visible !important;
+  background:#35140b !important;
+  background-image:none !important;
+  padding:24px 24px 35px !important;
+}
+
+#callPage .back-button{
+  position:absolute !important;
+  top:18px !important;
+  left:24px !important;
+  margin:0 !important;
+}
+
+#callPage .call-intro{
+  margin:8px auto 24px !important;
+}
+
+#callPage .call-intro h1{
+  margin-bottom:8px !important;
+  font-size:42px !important;
+}
+
+#callPage .call-intro p{
+  margin-bottom:0 !important;
+  line-height:1.4 !important;
+}
+
+#callPage .contact-layout{
+  align-items:start !important;
+  margin-top:0 !important;
+}
+
+#callPage .contact-form{
+  min-height:0 !important;
+  padding:25px 34px 28px !important;
+}
+
+#callPage .contact-form p{
+  margin-bottom:14px !important;
+}
+
+#callPage .contact-form label{
+  margin:8px 0 5px !important;
+}
+
+#callPage .contact-form input{
+  padding:11px 14px !important;
+}
+
+#callPage .contact-form textarea{
+  min-height:72px !important;
+}
+
+#callPage .contact-form button{
+  margin-top:12px !important;
+}
+
+@media(max-width:760px){
+  #callPage.call-page{
+    padding:78px 14px 30px !important;
+  }
+  #callPage .call-intro{
+    margin:0 auto 18px !important;
+  }
+  #callPage .call-intro h1{
+    font-size:34px !important;
+  }
 }
